@@ -7,8 +7,8 @@ WORKDIR /work
 # Be careful when updating the version of QEMU.
 # It may require modification of the build arguments below.
 # Make sure the SHA256 checksum is set correctly for the .tar.xz tarball.
-ARG VER_QEMU=11.2.0-rc1
-ARG SUM_QEMU=afa61391ade2f05f0b93a7510d736d22e54f74b91fd2c47d286640d595343870
+ARG VER_QEMU=11.2.0-rc2
+ARG SUM_QEMU=2f242d8d7da9732b5c807653b3793e25dfba8863211d9aa1c0775fc4e0831178
 
 # Only x86_64 and aarch64 are currently supported.
 # We have no plans to support 32-bit architectures.
