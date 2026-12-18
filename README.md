@@ -23,23 +23,17 @@ exception to this rule is if you can confirm the issue is reproducible on
 standard builds of QEMU. In which case, it is fine to take the issue straight
 to upstream.
 
-The AppImage is built under Debian 11, and should therefore be compatible with
-all reasonably modern distributions running Glibc 2.31 or up. Building on older
+Current versions of the AppImage are built under Rocky Linux 9. This makes them
+compatible with most distributions running **Glibc 2.34** or up (including most
+distros from 2022 or newer, such as Ubuntu 22.04 and RHEL 9). Building on older
 distributions is not possible due to lack of upstream support by the QEMU
 developers for older library versions and compilers, and would require too many
-hacky workarounds to get working. Debian 11 is therefore the oldest possible
+hacky workarounds to get working. As of version **11.2.x**, Rocky Linux 9
+(based on and compatible with RHEL 9), is therefore the oldest possible
 still-supported distro that can sensibly be used for building this AppImage.
-Debian 11 can be thought of as a middle-ground between Ubuntu 20.04 and 22.04.
-
-**NOTE:** The build distro for the AppImages will be switched to Rocky Linux 9
-starting from QEMU version **11.2.x**. This will raise the minimum host Glibc
-version to 2.34 (previously 2.31 with Debian 11). The AppImage will remain
-compatible with most distributions released in 2022 or later, including Ubuntu
-22.04 and RHEL 9. This change does NOT apply to the current stable version at
-the time of writing (**11.1.x**), nor older versions. The change was made due
-to (a) Debian 11 reaching end-of-life status and thus no longer receiving
-security updates, as well as (b) the upstream QEMU project dropping
-compatibility with older library versions and compilers.
+Versions **11.1.x** and older of the AppImage were built on Debian 11 (Glibc
+2.31), however this is unfortunately no longer possible due to it reaching
+end-of-life status as of late 2026.
 
 The build scripts in this repository are [MIT licensed](LICENSE). The output
 binaries produced by the script are covered under the same license terms as
